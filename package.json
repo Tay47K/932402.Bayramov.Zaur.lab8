@@ -1,0 +1,15 @@
+{
+  "name": "lab8-expense-tracker",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №8. Вариант 14: трекер расходов на проекты",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
